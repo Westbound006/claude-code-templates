@@ -27216,7 +27216,7 @@
       },
       "serverCard": {
         "url": "https://mcp.aitmpl.com/mcp/server-card",
-        "checkedAt": "2026-12-18T20:26:44Z",
+        "checkedAt": "2026-12-19T08:52:39Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -28007,7 +28007,7 @@
       },
       "serverCard": {
         "url": "https://mcp.gitranks.com/mcp/server-card",
-        "checkedAt": "2026-12-18T20:26:44Z",
+        "checkedAt": "2026-12-19T08:52:39Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -28156,7 +28156,7 @@
       },
       "serverCard": {
         "url": "https://huggingface.co/mcp/server-card",
-        "checkedAt": "2026-12-18T20:26:44Z",
+        "checkedAt": "2026-12-19T08:52:39Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -30093,7 +30093,7 @@
       },
       "serverCard": {
         "url": "https://agentvalley.dev/mcp/server-card",
-        "checkedAt": "2026-12-18T20:26:44Z",
+        "checkedAt": "2026-12-19T08:52:39Z",
         "valid": false,
         "errors": [
           "/ '$schema' is a required property",
@@ -30176,7 +30176,7 @@
       },
       "serverCard": {
         "url": "https://mcp.alphai.io/mcp/server-card",
-        "checkedAt": "2026-12-18T20:26:44Z",
+        "checkedAt": "2026-12-19T08:52:39Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -30255,7 +30255,7 @@
       },
       "serverCard": {
         "url": "https://mcp.feraterra.app/mcp/server-card",
-        "checkedAt": "2026-12-18T20:26:44Z",
+        "checkedAt": "2026-12-19T08:52:39Z",
         "valid": false,
         "errors": [
           "/ '$schema' is a required property",
@@ -30263,10 +30263,10 @@
         ],
         "endpointMatches": true,
         "name": "app.feraterra/mcp-server-feraterra",
-        "version": "3.9.1",
+        "version": "3.9.2",
         "title": "Fera Terra: Live Polymarket & Hyperliquid Whale Copy-Alpha, Open Positions, Arb & L2 Ladder MCP",
         "websiteUrl": "https://feraterra.app",
-        "repository": null,
+        "repository": "https://feraterra.app/git/feraterra-sdk.git",
         "protocolVersions": []
       }
     },
@@ -30613,7 +30613,7 @@
       },
       "serverCard": {
         "url": "https://mcp.openany.si/server-card",
-        "checkedAt": "2026-12-18T20:26:44Z",
+        "checkedAt": "2026-12-19T08:52:39Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -30808,7 +30808,7 @@
       },
       "serverCard": {
         "url": "https://mcp.bulkpublish.com/mcp/server-card",
-        "checkedAt": "2026-12-18T20:26:44Z",
+        "checkedAt": "2026-12-19T08:52:39Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -30939,7 +30939,7 @@
       },
       "serverCard": {
         "url": "https://api.databuddy.cc/v1/mcp/server-card",
-        "checkedAt": "2026-12-18T20:26:44Z",
+        "checkedAt": "2026-12-19T08:52:39Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -31421,7 +31421,7 @@
       },
       "serverCard": {
         "url": "https://mcp.pageree.com/server-card",
-        "checkedAt": "2026-12-18T20:26:44Z",
+        "checkedAt": "2026-12-19T08:52:39Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -31580,7 +31580,7 @@
       },
       "serverCard": {
         "url": "https://saascity.io/api/mcp/server-card",
-        "checkedAt": "2026-12-18T20:26:44Z",
+        "checkedAt": "2026-12-19T08:52:39Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -31632,7 +31632,7 @@
       },
       "serverCard": {
         "url": "https://seoaeogeo.app/mcp/server-card",
-        "checkedAt": "2026-12-18T20:26:44Z",
+        "checkedAt": "2026-12-19T08:52:39Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -31836,7 +31836,7 @@
       },
       "serverCard": {
         "url": "https://callforme.tel/mcp/server-card",
-        "checkedAt": "2026-12-18T20:26:44Z",
+        "checkedAt": "2026-12-19T08:52:39Z",
         "valid": false,
         "errors": [
           "/ '$schema' is a required property",
@@ -32215,7 +32215,7 @@
       },
       "serverCard": {
         "url": "https://www.taskade.com/mcp/server-card",
-        "checkedAt": "2026-12-18T20:26:44Z",
+        "checkedAt": "2026-12-19T08:52:39Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -32327,7 +32327,7 @@
       },
       "serverCard": {
         "url": "https://zambo.dev/mcp/server-card",
-        "checkedAt": "2026-12-18T20:26:44Z",
+        "checkedAt": "2026-12-19T08:52:39Z",
         "valid": false,
         "errors": [
           "/$schema 'https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json' does not match '^https://static\\\\.modelcontextprotocol\\\\.io/schemas/v1/server-card\\\\.schema\\\\.json$'",
@@ -32531,7 +32531,7 @@
       },
       "serverCard": {
         "url": "https://worldmonitor.app/mcp/server-card",
-        "checkedAt": "2026-12-18T20:26:44Z",
+        "checkedAt": "2026-12-19T08:52:39Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -32577,7 +32577,7 @@
       },
       "serverCard": {
         "url": "https://cheapcarent.com/mcp/server-card",
-        "checkedAt": "2026-12-18T20:26:44Z",
+        "checkedAt": "2026-12-19T08:52:39Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -32623,7 +32623,7 @@
       },
       "serverCard": {
         "url": "https://govisit.ai/mcp/server-card",
-        "checkedAt": "2026-12-18T20:26:44Z",
+        "checkedAt": "2026-12-19T08:52:39Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -154951,6 +154951,131 @@
         "hash": "9f061d401c4b4d71",
         "version": "2.12.0",
         "scannedAt": "2026-12-03T18:24:58Z"
+      }
+    },
+    {
+      "name": "nextshift",
+      "path": "productivity/nextshift",
+      "category": "productivity",
+      "type": "plugin",
+      "description": "Hand over between Claude Code sessions like a shift change: a small state file in your repo, a resume briefing at session start, and checkpoints before limits, compaction or exit.",
+      "author": "Unthinkable (Florian Gresak)",
+      "repo": "https://github.com/NoxDuo/nextshift",
+      "version": "0.1.1",
+      "license": "MIT",
+      "keywords": [
+        "handoff",
+        "resume",
+        "session",
+        "state",
+        "long-running",
+        "autonomous",
+        "checkpoint",
+        "usage-limits"
+      ],
+      "installCommand": "npx claude-code-templates@latest --plugin productivity/nextshift",
+      "downloads": 0,
+      "references": [
+        ".claude-plugin/icon.png",
+        ".claude-plugin/marketplace.json",
+        ".claude-plugin/plugin.json",
+        ".gitignore",
+        "CHANGELOG.md",
+        "LICENSE",
+        "docs/social-preview.png",
+        "hooks/hooks.json",
+        "package.json",
+        "scripts/init.js",
+        "scripts/lib/core.js",
+        "scripts/log.js",
+        "scripts/pre-compact.js",
+        "scripts/session-end.js",
+        "scripts/session-start.js",
+        "scripts/status.js",
+        "scripts/stop.js",
+        "skills/checkpoint/SKILL.md",
+        "skills/init/SKILL.md",
+        "skills/long-run-discipline/SKILL.md",
+        "skills/status/SKILL.md",
+        "templates/CLAUDE-snippet.md",
+        "templates/DECISIONS.md",
+        "templates/LOG.md",
+        "templates/STATE.md",
+        "tests/hooks.test.js"
+      ],
+      "contains": {
+        "skills": [
+          "checkpoint",
+          "init",
+          "long-run-discipline",
+          "status"
+        ],
+        "hooks": [
+          "PreCompact",
+          "SessionEnd",
+          "SessionStart",
+          "Stop"
+        ]
+      },
+      "source": {
+        "repo": "NoxDuo/nextshift",
+        "path": "",
+        "commit": "69cfe2005b9c49e7178f58cc4129be0a0e17fc03",
+        "license": "MIT",
+        "url": "https://github.com/NoxDuo/nextshift/tree/69cfe2005b9c49e7178f58cc4129be0a0e17fc03"
+      },
+      "skillspector": {
+        "score": 46,
+        "severity": "MEDIUM",
+        "recommendation": "CAUTION",
+        "issueCount": 4,
+        "analysis": "partial",
+        "findings": [
+          {
+            "id": "AR2",
+            "category": "Anti-Refusal",
+            "severity": "HIGH",
+            "title": "Anti-Refusal Statement",
+            "file": "README.md",
+            "line": 134,
+            "count": 1
+          },
+          {
+            "id": "AR2",
+            "category": "Anti-Refusal",
+            "severity": "HIGH",
+            "title": "Anti-Refusal Statement",
+            "file": "skills/long-run-discipline/SKILL.md",
+            "line": 8,
+            "count": 1
+          },
+          {
+            "id": "BH1",
+            "category": "Bundled Execution Surface",
+            "severity": "MEDIUM",
+            "title": "Bundled hooks can execute when matching lifecycle events occur.",
+            "file": "hooks/hooks.json",
+            "line": 1,
+            "count": 1
+          },
+          {
+            "id": "LP3",
+            "category": "MCP Least Privilege",
+            "severity": "MEDIUM",
+            "title": "Without declared permissions the skill's intent is opaque and cannot be validated.",
+            "file": "SKILL.md",
+            "line": 1,
+            "count": 1
+          }
+        ],
+        "categories": {
+          "Anti-Refusal": 2,
+          "Bundled Execution Surface": 1,
+          "MCP Least Privilege": 1
+        },
+        "hash": "b165a6289dccf0b8",
+        "version": "2.12.0",
+        "scannedAt": "2026-12-19T08:51:12Z"
       }
     },
     {

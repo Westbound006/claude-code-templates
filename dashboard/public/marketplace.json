@@ -105,6 +105,34 @@
       "category": "security"
     },
     {
+      "name": "nextshift",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/NoxDuo/nextshift.git",
+        "sha": "69cfe2005b9c49e7178f58cc4129be0a0e17fc03"
+      },
+      "displayName": "nextshift",
+      "description": "Hand over between Claude Code sessions like a shift change: a small state file in your repo, a resume briefing at session start, and checkpoints before limits, compaction or exit.",
+      "author": {
+        "name": "Unthinkable (Florian Gresak)",
+        "url": "https://unthinkable-epq.pages.dev"
+      },
+      "homepage": "https://github.com/NoxDuo/nextshift",
+      "repository": "https://github.com/NoxDuo/nextshift",
+      "keywords": [
+        "handoff",
+        "resume",
+        "session",
+        "state",
+        "long-running",
+        "autonomous",
+        "checkpoint",
+        "usage-limits"
+      ],
+      "license": "MIT",
+      "category": "productivity"
+    },
+    {
       "name": "o-plus-plus",
       "source": {
         "source": "git-subdir",
